@@ -1,0 +1,6 @@
+{
+  "name": "SENTINEL AI",
+  "description": "AI-powered personal fraud detection, explainable threat intelligence, and multi-channel digital defense ecosystem.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
